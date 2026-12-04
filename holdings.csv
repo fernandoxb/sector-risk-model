@@ -1,0 +1,111 @@
+setor,ticker,nome,peso
+XLK,AAPL,Apple Inc,0.173833
+XLK,NVDA,NVIDIA Corp,0.124216
+XLK,MSFT,Microsoft Corp,0.121726
+XLK,AVGO,Broadcom Inc,0.051914
+XLK,AMD,Advanced Micro Devices Inc,0.042535
+XLK,MU,Micron Technology Inc,0.034809
+XLK,PLTR,Palantir Technologies Inc Ordinary Shares - Class A,0.026394
+XLK,CSCO,Cisco Systems Inc,0.026350
+XLK,PANW,Palo Alto Networks Inc,0.022429
+XLK,INTC,Intel Corp,0.020040
+XLF,BRK-B,Berkshire Hathaway Inc Class B,0.133484
+XLF,JPM,JPMorgan Chase & Co,0.106960
+XLF,V,Visa Inc Class A,0.091213
+XLF,MA,Mastercard Inc Class A,0.067007
+XLF,BAC,Bank of America Corp,0.039489
+XLF,WFC,Wells Fargo & Co,0.030726
+XLF,GS,The Goldman Sachs Group Inc,0.030192
+XLF,MS,Morgan Stanley,0.025650
+XLF,C,Citigroup Inc,0.024527
+XLF,BLK,BlackRock Inc,0.020924
+XLE,XOM,ExxonMobil Holdings Corp,0.235992
+XLE,CVX,Chevron Corp,0.185459
+XLE,COP,ConocoPhillips,0.073663
+XLE,PSX,Phillips 66,0.044277
+XLE,MPC,Marathon Petroleum Corp,0.043685
+XLE,WMB,Williams Companies Inc,0.042273
+XLE,EOG,EOG Resources Inc,0.041937
+XLE,VLO,Valero Energy Corp,0.041002
+XLE,SLB,SLB Ltd,0.038702
+XLE,KMI,Kinder Morgan Inc Class P,0.033068
+XLV,LLY,Eli Lilly and Co,0.167704
+XLV,JNJ,Johnson & Johnson,0.098155
+XLV,ABBV,AbbVie Inc,0.077324
+XLV,MRK,Merck & Co Inc,0.052721
+XLV,UNH,UnitedHealth Group Inc,0.047915
+XLV,TMO,Thermo Fisher Scientific Inc,0.038233
+XLV,AMGN,Amgen Inc,0.037913
+XLV,GILD,Gilead Sciences Inc,0.032628
+XLV,ABT,Abbott Laboratories,0.027631
+XLV,PFE,Pfizer Inc,0.024495
+XLI,GE,GE Aerospace,0.064904
+XLI,RTX,RTX Corp,0.050585
+XLI,CAT,Caterpillar Inc,0.049611
+XLI,GEV,GE Vernova Inc,0.038991
+XLI,UNP,Union Pacific Corp,0.033507
+XLI,DE,Deere & Co,0.031199
+XLI,BA,Boeing Co,0.025485
+XLI,UBER,Uber Technologies Inc,0.025355
+XLI,ETN,Eaton Corp PLC,0.024207
+XLI,ADP,Automatic Data Processing Inc,0.023613
+XLY,AMZN,Amazon.com Inc,0.219924
+XLY,TSLA,Tesla Inc,0.186527
+XLY,HD,The Home Depot Inc,0.056673
+XLY,MCD,McDonald's Corp,0.046104
+XLY,TJX,TJX Companies Inc,0.038651
+XLY,LOW,Lowe's Companies Inc,0.033463
+XLY,SBUX,Starbucks Corp,0.031409
+XLY,BKNG,Booking Holdings Inc,0.028402
+XLY,MAR,Marriott International Inc Class A,0.022698
+XLY,HLT,Hilton Worldwide Holdings Inc,0.020934
+XLP,WMT,Walmart Inc,0.115481
+XLP,COST,Costco Wholesale Corp,0.095423
+XLP,PG,Procter & Gamble Co,0.080119
+XLP,KO,Coca-Cola Co,0.074036
+XLP,PM,Philip Morris International Inc,0.056829
+XLP,MO,Altria Group Inc,0.045286
+XLP,CL,Colgate-Palmolive Co,0.045098
+XLP,TGT,Target Corp,0.043664
+XLP,MDLZ,Mondelez International Inc Class A,0.043152
+XLP,PEP,PepsiCo Inc,0.041844
+XLU,NEE,NextEra Energy Inc,0.129944
+XLU,SO,Southern Co,0.079585
+XLU,DUK,Duke Energy Corp,0.074788
+XLU,CEG,Constellation Energy Corp,0.057883
+XLU,AEP,American Electric Power Co Inc,0.050678
+XLU,D,Dominion Energy Inc,0.043921
+XLU,SRE,Sempra,0.037792
+XLU,XEL,Xcel Energy Inc,0.036979
+XLU,ETR,Entergy Corp,0.036900
+XLU,EXC,Exelon Corp,0.034746
+XLB,LIN,Linde PLC,0.135017
+XLB,NEM,Newmont Corp,0.061428
+XLB,VMC,Vulcan Materials Co,0.054156
+XLB,ECL,Ecolab Inc,0.052927
+XLB,SHW,Sherwin-Williams Co,0.052163
+XLB,CRH,CRH PLC,0.050230
+XLB,APD,Air Products and Chemicals Inc,0.050137
+XLB,MLM,Martin Marietta Materials Inc,0.049886
+XLB,NUE,Nucor Corp,0.046691
+XLB,STLD,Steel Dynamics Inc,0.042414
+XLRE,WELL,Welltower Inc,0.117189
+XLRE,PLD,Prologis Inc,0.079782
+XLRE,EQIX,Equinix Inc,0.064300
+XLRE,AMT,American Tower Corp,0.056996
+XLRE,SPG,Simon Property Group Inc,0.050872
+XLRE,PSA,Public Storage,0.050449
+XLRE,VMRK,Vivmark Residential,0.044714
+XLRE,O,Realty Income Corp,0.044248
+XLRE,VTR,Ventas Inc,0.043703
+XLRE,CBRE,CBRE Group Inc Class A,0.043546
+XLC,META,Meta Platforms Inc Class A,0.205006
+XLC,GOOGL,Alphabet Inc Class A,0.105701
+XLC,GOOG,Alphabet Inc Class C,0.084640
+XLC,APP,AppLovin Corp Ordinary Shares - Class A,0.063224
+XLC,DIS,The Walt Disney Co,0.058220
+XLC,TTWO,Take-Two Interactive Software Inc,0.053081
+XLC,CMCSA,Comcast Corp Class A,0.049105
+XLC,TMUS,T-Mobile US Inc,0.044976
+XLC,VZ,Verizon Communications Inc,0.044806
+XLC,T,AT&T Inc,0.043323
