@@ -203,18 +203,28 @@ def test_alerta_de_dados_atrasados():
     assert a["severidade"] == "alta" and "2026-11-10" in a["texto"] and "2026-11-11" in a["texto"]
 
 
-def test_mudanca_de_grupo(ontem):
-    """Só a mudança de grupo gera alerta; mudar de posição dentro do mesmo grupo não. Sem grupo no estado de ontem
-    (estados antigos), não há alerta."""
+def test_mudanca_de_posicao(ontem):
+    """Só há alerta quando o intervalo de posições de hoje não tem nenhuma posição em comum com o de ontem. Mudar só o
+    número do grupo (porque um grupo acima se dividiu) não conta; estados antigos sem intervalos também não."""
     ontem = copy.deepcopy(ontem)
-    for t, g in (("XLK", 2), ("XLE", 2), ("XLU", 3)):
-        ontem["setores"][t]["grupo"] = g
+    for t, g, pos in (("XLK", 2, [2, 3]), ("XLE", 2, [2, 4]), ("XLU", 4, [9, 10])):
+        ontem["setores"][t] |= {"grupo": g, "posicoes": pos}
     hoje = copy.deepcopy(ontem) | {"asof": "2026-11-10"}
-    hoje["setores"]["XLK"] |= {"grupo": 1, "rank": 1}                     # sobe ao grupo 1: média
-    hoje["setores"]["XLU"] |= {"grupo": 3, "rank": 9}                     # muda de posição, mesmo grupo: nada
-    hoje["setores"]["XLE"] |= {"grupo": 3}                                # desce de grupo: baixa
-    assert {a for a in tipos(al.compare(ontem, hoje)) if a[0] == "grupo"} == {("grupo", "XLK", "média"), ("grupo", "XLE", "baixa")}
+    hoje["setores"]["XLK"] |= {"grupo": 1, "posicoes": [1, 1]}           # sai do intervalo para cima: média
+    hoje["setores"]["XLE"] |= {"grupo": 3, "posicoes": [5, 7]}           # sai para baixo: baixa
+    hoje["setores"]["XLU"] |= {"grupo": 5, "posicoes": [9, 11]}          # só muda o número do grupo: nada
+    assert {a for a in tipos(al.compare(ontem, hoje)) if a[0] == "posição"} == {("posição", "XLK", "média"),
+                                                                              ("posição", "XLE", "baixa")}
+    assert not [a for a in al.compare(ontem, hoje) if a["tipo"] == "grupo"]
     sem = copy.deepcopy(ontem)
     for s in sem["setores"].values():
-        s.pop("grupo", None)
-    assert not [a for a in al.compare(sem, hoje) if a["tipo"] == "grupo"]
+        s.pop("posicoes", None)
+    assert not [a for a in al.compare(sem, hoje) if a["tipo"] == "posição"]
+
+
+def test_estado_guarda_intervalo_de_posicoes():
+    sc = pd.DataFrame({"score_final": [60.0], "semaforo": ["verde"], "impacto": [3], "probabilidade": [2], "rank": [1],
+                       "grupo": [1], "rank_p05": [1.0], "rank_p95": [3.0]}, index=["XLK"])
+    st = al.build_state("2026-11-10", sc, pd.DataFrame(columns=["data", "setor", "ret"]),
+                        pd.DataFrame(columns=["fator", "setor", "aceite", "sinal"]), None)
+    assert st["setores"]["XLK"]["posicoes"] == [1, 3] and st["setores"]["XLK"]["grupo"] == 1

@@ -1,7 +1,7 @@
 ---
 tipo: documentacao-metodologica
 projeto: Modelo de Risco Setorial Interativo
-versao: 6.4
+versao: 6.5
 motor: Python (Streamlit + NetworkX + Plotly + yfinance + FRED)
 app: app/cockpit/app.py
 ---
@@ -270,7 +270,7 @@ $$\text{score}_i = 100 \sum_k w_k\, c_{i,k},\qquad \sum_k w_k = 1$$
 
 **Incerteza do ranking (v5.3):** os pesos são uma escolha. Para ver quanto a posição de cada setor depende deles, sorteiam-se 5 000 conjuntos de pesos à volta dos oficiais, $w \sim \text{Dirichlet}(20 \cdot w^{oficial})$ (o peso de 0,30 varia com desvio-padrão de cerca de 0,10), e recalcula-se o ranking. O `scorecard.csv` guarda `rank_p05` e `rank_p95` (as posições entre as quais o setor fica em 90% dos sorteios) e `p_top3`. Mede só a incerteza dos pesos, não a dos dados.
 
-**Grupos em vez de posições (desde 2026-11-14):** como os intervalos se sobrepõem, o cockpit mostra grupos. Pela ordem do score, um setor entra no grupo em curso só se o seu intervalo de posição partilhar pelo menos uma posição com o de **todos** os que já lá estão (em uma dimensão, é o mesmo que haver uma posição comum a todos); senão abre o grupo seguinte (`scorecard.grupos`, coluna `grupo`). O grupo aparece no Resumo, na tabela do score, na ficha e na dica de cada setor na teia, e no relatório semanal; o Sentinela avisa quando um setor muda de grupo (média se sobe, baixa se desce), mas não quando só muda de posição dentro do grupo. A posição continua guardada no estado diário.
+**Grupos em vez de posições (desde 2026-11-14):** como os intervalos se sobrepõem, o cockpit mostra grupos. Pela ordem do score, um setor entra no grupo em curso só se o seu intervalo de posição partilhar pelo menos uma posição com o de **todos** os que já lá estão (em uma dimensão, é o mesmo que haver uma posição comum a todos); senão abre o grupo seguinte (`scorecard.grupos`, coluna `grupo`). O grupo aparece no Resumo, na tabela do score, na ficha e na dica de cada setor na teia, e no relatório semanal; o Sentinela avisa quando o intervalo de posições de um setor deixa de ter qualquer posição em comum com o da véspera (média se sobe, baixa se desce). Até 2026-12-11 avisava quando mudava o número do grupo, mas esse número depende dos outros setores: quando um grupo acima se divide, todos os de baixo mudam de número sem terem mudado de risco (48 avisos em 17 corridas, a maioria deste tipo). A posição, o grupo e o intervalo (`posicoes`) ficam guardados no estado diário.
 
 ### C. Validação
 * O percentil na história própria e a mistura da cauda são verificados à mão; um setor pior em tudo fica em 1.º em todos os sorteios, e sem variação dos pesos o intervalo reduz-se à posição oficial.
@@ -379,7 +379,7 @@ Em cada run grava um estado compacto do dia em `data/state/estado_<data>.json`: 
 | Alerta | Regra | Severidade |
 | --- | --- | --- |
 | Semáforo | muda o semáforo de Basileia (VaR 99% do modelo oficial, 250 dias) | piora para vermelho: alta; piora para amarelo: média; melhoria: baixa |
-| Grupo | o setor muda de grupo do scorecard (secção 8) | média se sobe a um grupo de mais risco; baixa se desce |
+| Posição | o intervalo de posições do scorecard não tem nenhuma posição em comum com o da véspera (secção 8) | média se sobe para mais risco; baixa se desce |
 | Exceção | perda do dia > VaR 97,5% oficial previsto com dados até t−1 | média; alta se também > ES 97,5% |
 | Nível P × I | muda o nível de P × I: baixo ≤ 4, moderado ≤ 9, elevado ≤ 16, crítico ≤ 25 | sobe para crítico: alta; outra subida: média; descida: baixa |
 | Ligação medida | uma ligação fator → setor passa a ser aceite (\|t\| ≥ 2) ou deixa de o ser | entra: média; sai: baixa |
