@@ -1,0 +1,18 @@
+{
+ "asof": "2026-12-31",
+ "referencia": "2026-12-30",
+ "alertas": [
+  {
+   "severidade": "média",
+   "tipo": "nível P×I",
+   "alvo": "XLU",
+   "texto": "[[XLU]]: nível baixo → moderado (P×I 4 → 6, score 33,9 → 35,4)"
+  },
+  {
+   "severidade": "baixa",
+   "tipo": "nível P×I",
+   "alvo": "XLB",
+   "texto": "[[XLB]]: nível crítico → elevado (P×I 20 → 16, score 73,3 → 66,8)"
+  }
+ ]
+}

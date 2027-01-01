@@ -1,0 +1,332 @@
+{
+ "q": 0.05,
+ "anos": 3,
+ "grupos": {
+  "setores": {
+   "nu": 10.59,
+   "dias": 752,
+   "series": 11
+  },
+  "XLK": {
+   "nu": 11.77,
+   "dias": 751,
+   "series": 11
+  },
+  "XLF": {
+   "nu": 8.98,
+   "dias": 751,
+   "series": 11
+  },
+  "XLE": {
+   "nu": 9.54,
+   "dias": 752,
+   "series": 11
+  },
+  "XLV": {
+   "nu": 13.39,
+   "dias": 752,
+   "series": 11
+  },
+  "XLI": {
+   "nu": 10.36,
+   "dias": 692,
+   "series": 11
+  },
+  "XLY": {
+   "nu": 12.93,
+   "dias": 751,
+   "series": 11
+  },
+  "XLP": {
+   "nu": 16.12,
+   "dias": 751,
+   "series": 11
+  },
+  "XLU": {
+   "nu": 8.48,
+   "dias": 752,
+   "series": 11
+  },
+  "XLB": {
+   "nu": 14.73,
+   "dias": 752,
+   "series": 11
+  },
+  "XLRE": {
+   "nu": 10.93,
+   "dias": 752,
+   "series": 11
+  },
+  "XLC": {
+   "nu": 12.53,
+   "dias": 751,
+   "series": 11
+  }
+ },
+ "janelas": {
+  "1": {
+   "q": 0.1,
+   "grupos": {
+    "setores": {
+     "nu": 12.72,
+     "dias": 250,
+     "series": 11
+    },
+    "XLK": {
+     "nu": 10.51,
+     "dias": 249,
+     "series": 11
+    },
+    "XLF": {
+     "nu": 8.59,
+     "dias": 249,
+     "series": 11
+    },
+    "XLE": {
+     "nu": 12.44,
+     "dias": 250,
+     "series": 11
+    },
+    "XLV": {
+     "nu": 14.73,
+     "dias": 250,
+     "series": 11
+    },
+    "XLI": {
+     "nu": 16.08,
+     "dias": 249,
+     "series": 11
+    },
+    "XLY": {
+     "nu": 14.03,
+     "dias": 249,
+     "series": 11
+    },
+    "XLP": {
+     "nu": 21.91,
+     "dias": 249,
+     "series": 11
+    },
+    "XLU": {
+     "nu": 8.85,
+     "dias": 250,
+     "series": 11
+    },
+    "XLB": {
+     "nu": 16.95,
+     "dias": 250,
+     "series": 11
+    },
+    "XLRE": {
+     "nu": 13.46,
+     "dias": 250,
+     "series": 11
+    },
+    "XLC": {
+     "nu": 14.23,
+     "dias": 249,
+     "series": 11
+    }
+   }
+  },
+  "3": {
+   "q": 0.05,
+   "grupos": {
+    "setores": {
+     "nu": 10.59,
+     "dias": 752,
+     "series": 11
+    },
+    "XLK": {
+     "nu": 11.77,
+     "dias": 751,
+     "series": 11
+    },
+    "XLF": {
+     "nu": 8.98,
+     "dias": 751,
+     "series": 11
+    },
+    "XLE": {
+     "nu": 9.54,
+     "dias": 752,
+     "series": 11
+    },
+    "XLV": {
+     "nu": 13.39,
+     "dias": 752,
+     "series": 11
+    },
+    "XLI": {
+     "nu": 10.36,
+     "dias": 692,
+     "series": 11
+    },
+    "XLY": {
+     "nu": 12.93,
+     "dias": 751,
+     "series": 11
+    },
+    "XLP": {
+     "nu": 16.12,
+     "dias": 751,
+     "series": 11
+    },
+    "XLU": {
+     "nu": 8.48,
+     "dias": 752,
+     "series": 11
+    },
+    "XLB": {
+     "nu": 14.73,
+     "dias": 752,
+     "series": 11
+    },
+    "XLRE": {
+     "nu": 10.93,
+     "dias": 752,
+     "series": 11
+    },
+    "XLC": {
+     "nu": 12.53,
+     "dias": 751,
+     "series": 11
+    }
+   }
+  },
+  "5": {
+   "q": 0.05,
+   "grupos": {
+    "setores": {
+     "nu": 10.4,
+     "dias": 1253,
+     "series": 11
+    },
+    "XLK": {
+     "nu": 10.89,
+     "dias": 1252,
+     "series": 11
+    },
+    "XLF": {
+     "nu": 9.76,
+     "dias": 1252,
+     "series": 11
+    },
+    "XLE": {
+     "nu": 10.22,
+     "dias": 1253,
+     "series": 11
+    },
+    "XLV": {
+     "nu": 12.07,
+     "dias": 1253,
+     "series": 11
+    },
+    "XLI": {
+     "nu": 11.2,
+     "dias": 1252,
+     "series": 10
+    },
+    "XLY": {
+     "nu": 12.69,
+     "dias": 1252,
+     "series": 11
+    },
+    "XLP": {
+     "nu": 13.37,
+     "dias": 1252,
+     "series": 11
+    },
+    "XLU": {
+     "nu": 8.97,
+     "dias": 1242,
+     "series": 11
+    },
+    "XLB": {
+     "nu": 13.47,
+     "dias": 1253,
+     "series": 11
+    },
+    "XLRE": {
+     "nu": 11.32,
+     "dias": 1253,
+     "series": 11
+    },
+    "XLC": {
+     "nu": 12.36,
+     "dias": 1252,
+     "series": 11
+    }
+   }
+  },
+  "10": {
+   "q": 0.05,
+   "grupos": {
+    "setores": {
+     "nu": 9.58,
+     "dias": 2145,
+     "series": 11
+    },
+    "XLK": {
+     "nu": 10.55,
+     "dias": 2511,
+     "series": 10
+    },
+    "XLF": {
+     "nu": 8.85,
+     "dias": 2511,
+     "series": 11
+    },
+    "XLE": {
+     "nu": 9.85,
+     "dias": 2512,
+     "series": 11
+    },
+    "XLV": {
+     "nu": 11.15,
+     "dias": 2512,
+     "series": 11
+    },
+    "XLI": {
+     "nu": 10.69,
+     "dias": 2511,
+     "series": 9
+    },
+    "XLY": {
+     "nu": 12.59,
+     "dias": 2511,
+     "series": 11
+    },
+    "XLP": {
+     "nu": 13.1,
+     "dias": 2511,
+     "series": 11
+    },
+    "XLU": {
+     "nu": 9.14,
+     "dias": 2512,
+     "series": 10
+    },
+    "XLB": {
+     "nu": 13.63,
+     "dias": 2512,
+     "series": 11
+    },
+    "XLRE": {
+     "nu": 10.45,
+     "dias": 2512,
+     "series": 11
+    },
+    "XLC": {
+     "nu": 10.38,
+     "dias": 2144,
+     "series": 10
+    }
+   }
+  }
+ },
+ "cenarios": {
+  "nu": 8.04,
+  "gama": -0.175
+ }
+}
